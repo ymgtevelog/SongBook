@@ -53,7 +53,7 @@ a { color: inherit; }
 .terms { margin: 40px 0 0; }
 .terms h2 { font-size: 19px; }
 .terms p { margin: 6px 0 0; font-size: 15px; word-break: auto-phrase; }
-@media (min-width: 940px) { .terms p { font-size: clamp(14px, 1.49vw, 15px); white-space: nowrap; } }
+@media (min-width: 980px) { .terms p { font-size: min(15px, calc((100vw - 50px) / 66)); white-space: nowrap; } }
 
 #mp3, #youtube { margin-top: 64px; }
 #mp3 > h2, #youtube > h2 { font-size: clamp(25px, 6vw, 36px); }
