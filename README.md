@@ -32,7 +32,7 @@
 | 高畠町 | まほろばパラダイス！たかはた | `mp3/takahata-mahoroba-paradise.mp3` | 横 https://www.youtube.com/watch?v=ZBvtILmtOA0 |
 | フラワー長井線 | 花咲くレールで GO! GO! | `mp3/flower-nagai-line-go-go.mp3` | 横 https://www.youtube.com/watch?v=xKIGR9MJyzg |
 | 置賜地方の冬 | こさこい！置賜の冬 | `mp3/winter-okitama-kosakoi.mp3` | 縦 https://www.youtube.com/watch?v=Wt26roN-XPQ |
-| 鶴岡市 | つかる♨つるおか！ | `mp3/tsuruoka-tsukaru-tsuruoka.mp3` | 横 https://www.youtube.com/watch?v=SODynaae6EA |
+| 鶴岡市 | つかる♨つるおか！ | `mp3/tsuruoka-tsukaru-tsuruoka.mp3` | 縦 https://www.youtube.com/watch?v=VDXssh_9u30 |
 | 酒田市 | さかたさんぽ | `mp3/sakata-sakata-sanpo.mp3` | 横 https://www.youtube.com/watch?v=mYGgygK9GnU |
 | 三川町 | なかなかやるでしょ！三川町 | `mp3/mikawa-nakanaka-yarudesho.mp3` | 横 https://www.youtube.com/watch?v=UfwkupmFsqU |
 | 庄内町 | りゅうっと！庄内町 | `mp3/shonai-ryutto-shonaimachi.mp3` | 横 https://www.youtube.com/watch?v=C_3ZHzd9QoM |
