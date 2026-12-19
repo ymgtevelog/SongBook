@@ -50,9 +50,10 @@ a { color: inherit; }
 .staves .two span { font-size: 13px; line-height: 1.3; text-align: start; }
 @media (min-width: 1000px) { .staves { grid-template-columns: repeat(21, 1fr); } .staves ol { grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); } .staves .all, .staves .mogami, .staves .okitama { grid-column: span 8; } .staves .shonai { grid-column: span 5; } .staves .murayama { grid-column: span 13; } }
 
-.terms { margin: 40px 0 0; max-width: 46em; }
+.terms { margin: 40px 0 0; }
 .terms h2 { font-size: 19px; }
-.terms p { margin: 6px 0 0; }
+.terms p { margin: 6px 0 0; font-size: 15px; word-break: auto-phrase; }
+@media (min-width: 940px) { .terms p { font-size: clamp(14px, 1.49vw, 15px); white-space: nowrap; } }
 
 #mp3, #youtube { margin-top: 64px; }
 #mp3 > h2, #youtube > h2 { font-size: clamp(25px, 6vw, 36px); }
